@@ -6,5 +6,5 @@
   "description": "An animated cat that sits on your head. Client side only.",
   "environment": "client",
   "entrypoints": { "client": ["headcat.HeadCat"] },
-  "depends": { "fabricloader": ">=0.18.4", "minecraft": "~26.1", "fabric-api": "*" }
+  "depends": { "fabricloader": ">=0.18.4", "minecraft": "~26.2", "fabric-api": "*" }
 }
